@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClickPhantom</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="logo">&#x1F9E9;</span>
+      <h1>ClickPhantom</h1>
+    </header>
+
+    <div class="status-card" id="statusCard">
+      <div class="status-indicator" id="statusIndicator"></div>
+      <span class="status-text" id="statusText">Checking...</span>
+    </div>
+
+    <button class="toggle-btn" id="toggleBtn">
+      <span class="toggle-icon" id="toggleIcon">&#x23F3;</span>
+      <span class="toggle-text" id="toggleText">Loading...</span>
+    </button>
+
+    <div class="info">
+      <p id="domainText">Domain: ...</p>
+      <p class="hint" id="hintText"></p>
+    </div>
+
+    <footer>
+      <a href="#" id="settingsLink">&#x2699;&#xFE0F; Settings</a>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

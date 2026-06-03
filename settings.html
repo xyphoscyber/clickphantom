@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClickPhantom Settings</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="logo">&#x1F9E9;</span>
+      <h1>ClickPhantom Settings</h1>
+    </header>
+
+    <section class="card">
+      <h2>&#x26A1; General</h2>
+      <label class="switch-row">
+        <span class="switch-label">Auto-unblock on all sites</span>
+        <input type="checkbox" id="autoUnblock">
+        <span class="switch"></span>
+      </label>
+      <p class="desc">Automatically enable unblocking on every website you visit. Use the blacklist to exclude specific domains.</p>
+
+      <label class="switch-row">
+        <span class="switch-label">Full interaction unlock</span>
+        <input type="checkbox" id="fullUnlock">
+        <span class="switch"></span>
+      </label>
+      <p class="desc">Also unblock keyboard shortcuts, drag-and-drop, and other interaction restrictions beyond right-click and selection.</p>
+    </section>
+
+    <section class="card">
+      <h2>&#x1F4CB; Domain Rules</h2>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="whitelist">Whitelist</button>
+        <button class="tab-btn" data-tab="blacklist">Blacklist</button>
+      </div>
+
+      <div class="tab-content" id="whitelistTab">
+        <p class="desc">When auto-unblock is OFF, only these domains will be unblocked.</p>
+        <div class="input-row">
+          <input type="text" id="whitelistInput" placeholder="example.com">
+          <button id="addWhitelist">&#x2795; Add</button>
+        </div>
+        <ul class="domain-list" id="whitelistList"></ul>
+      </div>
+
+      <div class="tab-content hidden" id="blacklistTab">
+        <p class="desc">When auto-unblock is ON, these domains will never be unblocked.</p>
+        <div class="input-row">
+          <input type="text" id="blacklistInput" placeholder="example.com">
+          <button id="addBlacklist">&#x2795; Add</button>
+        </div>
+        <ul class="domain-list" id="blacklistList"></ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>&#x1F6E1;&#xFE0F; Privacy</h2>
+      <p class="desc">ClickPhantom operates entirely offline. No data is collected, transmitted, or stored outside your browser. All settings are saved locally using the Chrome Storage API.</p>
+    </section>
+
+    <div class="actions">
+      <button class="save-btn" id="saveBtn">&#x1F4BE; Save Settings</button>
+      <span class="save-status" id="saveStatus"></span>
+    </div>
+  </div>
+  <script src="settings.js"></script>
+</body>
+</html>
